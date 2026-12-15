@@ -3,8 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Pshik — Lemonades from the old kiosk</title>
-<meta name="description" content="Pshik brings back tarragon, pear, cherry and cream soda lemonades, made with real juice and half the sugar. Spin the can, pick a flavour, order a pack.">
+<title>Pshik: 3D product brand website template (HTML, live demo)</title>
+<meta name="description" content="Product brand site with a 3D can. A real 3D can you can turn. Pick a flavour and the model, the name, the facts and the whole page change colour. One-page HTML, CSS and JavaScript template, $9.">
+<link rel="canonical" href="https://3dmodelier.github.io/obiom/templates/pshik/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Pshik: 3D product brand website template (HTML, live demo)">
+<meta property="og:description" content="Product brand site with a 3D can. A real 3D can you can turn. Pick a flavour and the model, the name, the facts and the whole page change colour. One-page HTML, CSS and JavaScript template, $9.">
+<meta property="og:url" content="https://3dmodelier.github.io/obiom/templates/pshik/">
+<meta property="og:image" content="https://3dmodelier.github.io/obiom/templates/covers/pshik.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="587">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -330,5 +339,17 @@ try {
   console.warn('3D view unavailable', err);
 }
 </script>
+<!-- template bar -->
+<style>
+.tplbar{all:initial;position:fixed;right:16px;bottom:16px;z-index:9999;display:flex;gap:4px;padding:4px;background:#fff;border:1px solid #000;border-radius:10px;font:500 14px/1 system-ui,-apple-system,"Segoe UI",sans-serif}
+.tplbar a{all:unset;box-sizing:border-box;cursor:pointer;padding:12px 14px;border-radius:7px;color:#000;white-space:nowrap}
+.tplbar a:hover{background:#eee}
+.tplbar a.buy{background:#000;color:#fff}
+.tplbar a.buy:hover{background:#333}
+.tplbar a:focus-visible{outline:3px solid #2A5BFF;outline-offset:2px}
+@media (max-width:480px){.tplbar{right:10px;bottom:10px}.tplbar a{padding:12px 11px;font-size:13px}}
+@media print{.tplbar{display:none}}
+</style>
+<nav class="tplbar" aria-label="About this template"><a href="../">All templates</a><a class="buy" href="https://payhip.com/b/z48ZP">Get this template, $9</a></nav>
 </body>
 </html>

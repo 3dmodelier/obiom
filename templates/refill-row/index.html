@@ -3,7 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Refill Row — bring the jar, we fill the rest</title>
+<title>Refill Row: eco shop website template (HTML, live demo)</title>
+<meta name="description" content="Eco shop site. A calculator that fills a jar as it counts the plastic you save, a pantry price list, and live open-now hours. One-page HTML, CSS and JavaScript template, $9.">
+<link rel="canonical" href="https://3dmodelier.github.io/obiom/templates/refill-row/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Refill Row: eco shop website template (HTML, live demo)">
+<meta property="og:description" content="Eco shop site. A calculator that fills a jar as it counts the plastic you save, a pantry price list, and live open-now hours. One-page HTML, CSS and JavaScript template, $9.">
+<meta property="og:url" content="https://3dmodelier.github.io/obiom/templates/refill-row/">
+<meta property="og:image" content="https://3dmodelier.github.io/obiom/templates/covers/refill-row.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="587">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,400..800,100&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
@@ -207,5 +217,17 @@ const now=new Date(),d=(now.getDay()+6)%7,h=now.getHours()+now.getMinutes()/60;
 document.getElementById('hours').innerHTML=H.map((x,i)=>`<li class="${i===d?'today':''}"><span>${x[0]}</span><span>${x[1]?x[1][0]+':00 – '+x[1][1]+':00':'Closed'}</span></li>`).join('');
 const t=H[d][1];document.getElementById('open').lastChild.textContent=t&&h>=t[0]&&h<t[1]?` Open now, until ${t[1]}:00`:' Closed right now';
 </script>
+<!-- template bar -->
+<style>
+.tplbar{all:initial;position:fixed;right:16px;bottom:16px;z-index:9999;display:flex;gap:4px;padding:4px;background:#fff;border:1px solid #000;border-radius:10px;font:500 14px/1 system-ui,-apple-system,"Segoe UI",sans-serif}
+.tplbar a{all:unset;box-sizing:border-box;cursor:pointer;padding:12px 14px;border-radius:7px;color:#000;white-space:nowrap}
+.tplbar a:hover{background:#eee}
+.tplbar a.buy{background:#000;color:#fff}
+.tplbar a.buy:hover{background:#333}
+.tplbar a:focus-visible{outline:3px solid #2A5BFF;outline-offset:2px}
+@media (max-width:480px){.tplbar{right:10px;bottom:10px}.tplbar a{padding:12px 11px;font-size:13px}}
+@media print{.tplbar{display:none}}
+</style>
+<nav class="tplbar" aria-label="About this template"><a href="../">All templates</a><a class="buy" href="https://payhip.com/b/LY7re">Get this template, $9</a></nav>
 </body>
 </html>
